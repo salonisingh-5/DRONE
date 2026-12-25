@@ -22,12 +22,15 @@
     <a name="simrand" val="0" />
   </options>
   <mappings />
-  <toolbar />
+  <toolbar>
+    <tool name="Poke Tool" />
+    <tool name="Edit Tool" />
+  </toolbar>
   <circuit name="AXIS">
     <a name="appearance" val="custom" />
     <a name="circuit" val="AXIS" />
     <appear>
-      <rect fill="none" height="190" stroke="#000000" stroke-width="2" width="160" x="50" y="50" />
+      <rect fill="none" height="230" stroke="#000000" stroke-width="2" width="160" x="50" y="50" />
       <text dominant-baseline="central" font-family="SansSerif" font-size="12" text-anchor="middle" x="130" y="145">AXIS</text>
       <circ-anchor facing="east" x="50" y="50" />
       <circ-port dir="in" pin="200,160" x="50" y="70" />
@@ -45,7 +48,7 @@
       <circ-port dir="out" pin="600,2210" x="210" y="110" />
       <circ-port dir="out" pin="600,2270" x="210" y="190" />
       <circ-port dir="out" pin="800,2210" x="210" y="130" />
-    </appear>
+    <circ-port dir="in" pin="1000,220" x="50" y="230" /><circ-port dir="in" pin="1200,220" x="50" y="250" /><circ-port dir="out" pin="800,2270" x="210" y="210" /></appear>
     <comp lib="0" loc="(1000,380)" name="Constant">
       <a name="value" val="0x10" />
       <a name="width" val="8" />
@@ -67,11 +70,11 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1060,1270)" name="Tunnel">
-      <a name="label" val="INTD" />
-      <a name="width" val="8" />
+      <a name="label" val="INTD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1060,1510)" name="Tunnel">
-      <a name="label" val="RD" />
+      <a name="label" val="RD_pre" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1060,2000)" name="Tunnel">
@@ -128,22 +131,22 @@
     <comp lib="0" loc="(140,1150)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="TR" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,1170)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="C4" />
-      <a name="width" val="8" />
+      <a name="label" val="C4_16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,1260)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="INTN" />
-      <a name="width" val="8" />
+      <a name="label" val="INTN16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,1280)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="IHI" />
-      <a name="width" val="8" />
+      <a name="label" val="IHI16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,1640)" name="Tunnel">
       <a name="facing" val="east" />
@@ -197,7 +200,7 @@
     </comp>
     <comp lib="0" loc="(140,940)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ZERO" />
+      <a name="label" val="TGT" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(140,960)" name="Tunnel">
@@ -261,8 +264,8 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(220,1160)" name="Tunnel">
-      <a name="label" val="TRR" />
-      <a name="width" val="8" />
+      <a name="label" val="TRR16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(220,1260)" name="Tunnel">
       <a name="label" val="ic_g" />
@@ -350,13 +353,13 @@
     </comp>
     <comp lib="0" loc="(420,1150)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="TRR" />
-      <a name="width" val="8" />
+      <a name="label" val="TRR16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(420,1170)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="SH3" />
-      <a name="width" val="3" />
+      <a name="label" val="SH3_4" />
+      <a name="width" val="4" />
     </comp>
     <comp lib="0" loc="(420,160)" name="Tunnel">
       <a name="label" val="RST" />
@@ -424,13 +427,13 @@
     </comp>
     <comp lib="0" loc="(430,1260)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="INTN" />
-      <a name="width" val="8" />
+      <a name="label" val="INTN16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,1280)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="IHI" />
-      <a name="width" val="8" />
+      <a name="label" val="IHI16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,1500)" name="Tunnel">
       <a name="facing" val="east" />
@@ -467,12 +470,12 @@
       <a name="label" val="RST" />
     </comp>
     <comp lib="0" loc="(500,1160)" name="Tunnel">
-      <a name="label" val="IA" />
-      <a name="width" val="8" />
+      <a name="label" val="IA16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(500,1270)" name="Tunnel">
-      <a name="label" val="ic_m" />
-      <a name="width" val="8" />
+      <a name="label" val="ic_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(500,1510)" name="Tunnel">
       <a name="label" val="KK" />
@@ -556,23 +559,23 @@
     </comp>
     <comp lib="0" loc="(700,1150)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="INTEG" />
-      <a name="width" val="8" />
+      <a name="label" val="INTEG16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,1170)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="IA" />
-      <a name="width" val="8" />
+      <a name="label" val="IA16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,1260)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ic_m" />
-      <a name="width" val="8" />
+      <a name="label" val="ic_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,1280)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ILO" />
-      <a name="width" val="8" />
+      <a name="label" val="ILO16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,1500)" name="Tunnel">
       <a name="facing" val="east" />
@@ -637,8 +640,8 @@
       <a name="label" val="RST" />
     </comp>
     <comp lib="0" loc="(780,1160)" name="Tunnel">
-      <a name="label" val="INTN" />
-      <a name="width" val="8" />
+      <a name="label" val="INTN16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(780,1280)" name="Tunnel">
       <a name="label" val="ic_l" />
@@ -677,7 +680,7 @@
     <comp lib="0" loc="(800,220)" name="Pin">
       <a name="appearance" val="classic" />
       <a name="label" val="TR" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(800,2210)" name="Pin">
       <a name="appearance" val="classic" />
@@ -699,7 +702,7 @@
     </comp>
     <comp lib="0" loc="(820,220)" name="Tunnel">
       <a name="label" val="TR" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(820,380)" name="Tunnel">
       <a name="label" val="C4" />
@@ -721,13 +724,13 @@
     </comp>
     <comp lib="0" loc="(990,1260)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ic_m" />
-      <a name="width" val="8" />
+      <a name="label" val="ic_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,1280)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ILO" />
-      <a name="width" val="8" />
+      <a name="label" val="ILO16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,1990)" name="Tunnel">
       <a name="facing" val="east" />
@@ -747,20 +750,20 @@
       <a name="size" val="30" />
     </comp>
     <comp lib="2" loc="(1040,1270)" name="Multiplexer">
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="2" loc="(200,1510)" name="Multiplexer">
       <a name="width" val="8" />
     </comp>
     <comp lib="2" loc="(480,1270)" name="Multiplexer">
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="2" loc="(480,1510)" name="Multiplexer">
       <a name="width" val="8" />
     </comp>
     <comp lib="3" loc="(1040,1510)" name="Adder" />
-    <comp lib="3" loc="(200,1160)" name="Adder" />
-    <comp lib="3" loc="(200,1270)" name="Comparator" />
+    <comp lib="3" loc="(200,1160)" name="Adder"><a name="width" val="16" /></comp>
+    <comp lib="3" loc="(200,1270)" name="Comparator"><a name="width" val="16" /></comp>
     <comp lib="3" loc="(200,1650)" name="Adder" />
     <comp lib="3" loc="(200,1890)" name="Comparator" />
     <comp lib="3" loc="(200,2000)" name="Comparator" />
@@ -769,7 +772,7 @@
     <comp lib="3" loc="(200,950)" name="Subtractor" />
     <comp lib="3" loc="(480,1160)" name="Shifter">
       <a name="shift" val="ar" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="3" loc="(480,1890)" name="Comparator" />
     <comp lib="3" loc="(480,2000)" name="Comparator" />
     <comp lib="3" loc="(480,600)" name="Subtractor" />
@@ -777,8 +780,8 @@
     <comp lib="3" loc="(480,950)" name="Shifter">
       <a name="shift" val="ar" />
     </comp>
-    <comp lib="3" loc="(760,1160)" name="Adder" />
-    <comp lib="3" loc="(760,1270)" name="Comparator" />
+    <comp lib="3" loc="(760,1160)" name="Adder"><a name="width" val="16" /></comp>
+    <comp lib="3" loc="(760,1270)" name="Comparator"><a name="width" val="16" /></comp>
     <comp lib="3" loc="(760,1510)" name="Adder" />
     <comp lib="3" loc="(760,600)" name="Shifter">
       <a name="shift" val="ar" />
@@ -971,7 +974,7 @@
     <wire from="(990,1280)" to="(1010,1280)" />
     <wire from="(990,1990)" to="(1010,1990)" />
     <wire from="(990,2010)" to="(1010,2010)" />
-  </circuit>
+  <comp lib="0" loc="(200,2360)" name="Constant"><a name="width" val="16" /><a name="value" val="0x4" /></comp><comp lib="0" loc="(220,2360)" name="Tunnel"><a name="label" val="C4_16" /><a name="width" val="16" /></comp><wire from="(200,2360)" to="(220,2360)" /><comp lib="0" loc="(400,2360)" name="Constant"><a name="width" val="16" /><a name="value" val="0x8" /></comp><comp lib="0" loc="(420,2360)" name="Tunnel"><a name="label" val="IHI16" /><a name="width" val="16" /></comp><wire from="(400,2360)" to="(420,2360)" /><comp lib="0" loc="(600,2360)" name="Constant"><a name="width" val="16" /><a name="value" val="0xfff8" /></comp><comp lib="0" loc="(620,2360)" name="Tunnel"><a name="label" val="ILO16" /><a name="width" val="16" /></comp><wire from="(600,2360)" to="(620,2360)" /><comp lib="0" loc="(800,2360)" name="Constant"><a name="width" val="4" /><a name="value" val="0x3" /></comp><comp lib="0" loc="(820,2360)" name="Tunnel"><a name="label" val="SH3_4" /><a name="width" val="4" /></comp><wire from="(800,2360)" to="(820,2360)" /><comp lib="0" loc="(200,2440)" name="Bit Extender"><a name="in_width" val="8" /><a name="out_width" val="16" /></comp><comp lib="0" loc="(160,2440)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="INTEG" /><a name="width" val="8" /></comp><comp lib="0" loc="(200,2440)" name="Tunnel"><a name="label" val="INTEG16" /><a name="width" val="16" /></comp><comp lib="0" loc="(400,2440)" name="Bit Extender"><a name="in_width" val="16" /><a name="out_width" val="8" /></comp><comp lib="0" loc="(360,2440)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="INTD16" /><a name="width" val="16" /></comp><comp lib="0" loc="(400,2440)" name="Tunnel"><a name="label" val="INTD" /><a name="width" val="8" /></comp><comp lib="0" loc="(1000,220)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="FD" /><a name="width" val="8" /></comp><comp lib="0" loc="(1020,220)" name="Tunnel"><a name="label" val="FD" /><a name="width" val="8" /></comp><wire from="(1000,220)" to="(1020,220)" /><comp lib="3" loc="(1200,1400)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(1140,1390)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="RD_pre" /><a name="width" val="8" /></comp><wire from="(1140,1390)" to="(1160,1390)" /><comp lib="0" loc="(1140,1410)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="FD" /><a name="width" val="8" /></comp><wire from="(1140,1410)" to="(1160,1410)" /><comp lib="0" loc="(1220,1400)" name="Tunnel"><a name="label" val="RD" /><a name="width" val="8" /></comp><wire from="(1200,1400)" to="(1220,1400)" /><comp lib="0" loc="(1200,220)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="TGT" /><a name="width" val="8" /></comp><comp lib="0" loc="(1220,220)" name="Tunnel"><a name="label" val="TGT" /><a name="width" val="8" /></comp><wire from="(1200,220)" to="(1220,220)" /><comp lib="0" loc="(780,2270)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="b34" /></comp><comp lib="0" loc="(800,2270)" name="Pin"><a name="appearance" val="classic" /><a name="facing" val="west" /><a name="label" val="BAD_DIFF" /><a name="type" val="output" /></comp><wire from="(780,2270)" to="(800,2270)" /></circuit>
   <circuit name="main">
     <a name="circuit" val="main" />
     <a name="simulationFrequency" val="64.0" />
@@ -1106,7 +1109,7 @@
       <a name="label" val="RST" />
     </comp>
     <comp lib="0" loc="(1060,1030)" name="Tunnel">
-      <a name="label" val="T" />
+      <a name="label" val="T_raw" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1060,1590)" name="Tunnel">
@@ -1120,16 +1123,16 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1060,2860)" name="Tunnel">
-      <a name="label" val="ACC" />
-      <a name="width" val="8" />
+      <a name="label" val="ACC16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1060,3000)" name="Tunnel">
-      <a name="label" val="UCL" />
-      <a name="width" val="8" />
+      <a name="label" val="UCL16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1060,3110)" name="Tunnel">
       <a name="label" val="TR_P" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1060,3370)" name="Tunnel">
       <a name="label" val="NS0" />
@@ -1214,7 +1217,7 @@
     <comp lib="0" loc="(1100,1400)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="TR_Y" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1180,6510)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1292,13 +1295,13 @@
     </comp>
     <comp lib="0" loc="(1260,2850)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ACC" />
-      <a name="width" val="8" />
+      <a name="label" val="ACC16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1260,2870)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="SH2" />
-      <a name="width" val="3" />
+      <a name="label" val="SH2_4" />
+      <a name="width" val="4" />
     </comp>
     <comp lib="0" loc="(1270,1800)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1430,8 +1433,8 @@
       <a name="label" val="FIRST" />
     </comp>
     <comp lib="0" loc="(1340,2860)" name="Tunnel">
-      <a name="label" val="URAW" />
-      <a name="width" val="8" />
+      <a name="label" val="URAW16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1340,3110)" name="Tunnel">
       <a name="label" val="UC_Y" />
@@ -1444,19 +1447,19 @@
       <a name="label" val="t2f" />
     </comp>
     <comp lib="0" loc="(1340,4720)" name="Tunnel">
-      <a name="label" val="MOT1" />
+      <a name="label" val="M1_ok" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1340,4830)" name="Tunnel">
-      <a name="label" val="MOT2" />
+      <a name="label" val="M2_ok" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1340,4940)" name="Tunnel">
-      <a name="label" val="MOT3" />
+      <a name="label" val="M3_ok" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1340,5050)" name="Tunnel">
-      <a name="label" val="MOT4" />
+      <a name="label" val="M4_ok" />
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(1380,6510)" name="Tunnel">
@@ -1501,23 +1504,23 @@
     </comp>
     <comp lib="0" loc="(140,2850)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="MULA" />
-      <a name="width" val="8" />
+      <a name="label" val="MULA16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,2870)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="MULB" />
-      <a name="width" val="8" />
+      <a name="label" val="MULB16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,2990)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="URAW" />
-      <a name="width" val="8" />
+      <a name="label" val="URAW16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,3010)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="UHI" />
-      <a name="width" val="8" />
+      <a name="label" val="UHI16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(140,3360)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1862,8 +1865,8 @@
     </comp>
     <comp lib="0" loc="(1550,3110)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="PROD" />
-      <a name="width" val="8" />
+      <a name="label" val="PROD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1550,3140)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1939,7 +1942,7 @@
     </comp>
     <comp lib="0" loc="(1620,3110)" name="Tunnel">
       <a name="label" val="TR_Y" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(1620,3480)" name="Tunnel">
       <a name="label" val="N1" />
@@ -1989,7 +1992,7 @@
     <comp lib="0" loc="(180,1400)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="TR_R" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(180,2140)" name="Tunnel">
       <a name="facing" val="north" />
@@ -2065,10 +2068,8 @@
       <a name="appearance" val="classic" />
       <a name="label" val="clk" />
     </comp>
-    <comp lib="0" loc="(200,2040)" name="Constant">
-      <a name="value" val="0x4" />
-      <a name="width" val="8" />
-    </comp>
+    <comp lib="0" loc="(200,2040)" name="Pin">
+      <a name="label" val="kp" /><a name="width" val="8" /><a name="appearance" val="classic" /></comp>
     <comp lib="0" loc="(200,220)" name="Pin">
       <a name="appearance" val="classic" />
       <a name="label" val="kick_roll" />
@@ -2211,8 +2212,8 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(220,2860)" name="Tunnel">
-      <a name="label" val="PROD" />
-      <a name="width" val="8" />
+      <a name="label" val="PROD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(220,2990)" name="Tunnel">
       <a name="label" val="uclamp_g" />
@@ -2495,7 +2496,7 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(420,160)" name="Tunnel">
-      <a name="label" val="ARM" />
+      <a name="label" val="ARM_raw" />
     </comp>
     <comp lib="0" loc="(420,1600)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2649,28 +2650,28 @@
     </comp>
     <comp lib="0" loc="(430,2850)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ACC" />
-      <a name="width" val="8" />
+      <a name="label" val="ACC16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,2870)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ZERO" />
-      <a name="width" val="8" />
+      <a name="label" val="ZERO16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,2990)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="URAW" />
-      <a name="width" val="8" />
+      <a name="label" val="URAW16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,3010)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="UHI" />
-      <a name="width" val="8" />
+      <a name="label" val="UHI16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,3110)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="PROD" />
-      <a name="width" val="8" />
+      <a name="label" val="PROD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(430,3140)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2686,7 +2687,7 @@
     </comp>
     <comp lib="0" loc="(430,3490)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="BAD_Y" />
+      <a name="label" val="BAD_Y_safe" />
     </comp>
     <comp lib="0" loc="(430,3580)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2895,10 +2896,8 @@
       <a name="facing" val="north" />
       <a name="label" val="SC1" />
     </comp>
-    <comp lib="0" loc="(480,2040)" name="Constant">
-      <a name="value" val="0x2" />
-      <a name="width" val="8" />
-    </comp>
+    <comp lib="0" loc="(480,2040)" name="Pin">
+      <a name="label" val="kd" /><a name="width" val="8" /><a name="appearance" val="classic" /></comp>
     <comp lib="0" loc="(490,3170)" name="Tunnel">
       <a name="label" val="RST" />
     </comp>
@@ -2962,16 +2961,16 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(500,2860)" name="Tunnel">
-      <a name="label" val="ACCB" />
-      <a name="width" val="8" />
+      <a name="label" val="ACCB16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(500,3000)" name="Tunnel">
-      <a name="label" val="uclamp_m" />
-      <a name="width" val="8" />
+      <a name="label" val="uclamp_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(500,3110)" name="Tunnel">
       <a name="label" val="TR_R" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(500,3370)" name="Tunnel">
       <a name="label" val="TZ" />
@@ -3216,7 +3215,7 @@
     <comp lib="0" loc="(640,1400)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="TR_P" />
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,1020)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3260,23 +3259,23 @@
     </comp>
     <comp lib="0" loc="(700,2850)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ACCB" />
-      <a name="width" val="8" />
+      <a name="label" val="ACCB16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,2870)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="PROD" />
-      <a name="width" val="8" />
+      <a name="label" val="PROD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,2990)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="uclamp_m" />
-      <a name="width" val="8" />
+      <a name="label" val="uclamp_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,3010)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ULO" />
-      <a name="width" val="8" />
+      <a name="label" val="ULO16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(700,4170)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3477,9 +3476,8 @@
       <a name="facing" val="north" />
       <a name="label" val="OP0" />
     </comp>
-    <comp lib="0" loc="(760,2040)" name="Constant">
-      <a name="width" val="8" />
-    </comp>
+    <comp lib="0" loc="(760,2040)" name="Pin">
+      <a name="label" val="ki" /><a name="width" val="8" /><a name="appearance" val="classic" /></comp>
     <comp lib="0" loc="(770,3170)" name="Tunnel">
       <a name="label" val="RST" />
     </comp>
@@ -3520,8 +3518,8 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="0" loc="(780,2860)" name="Tunnel">
-      <a name="label" val="ACCS" />
-      <a name="width" val="8" />
+      <a name="label" val="ACCS16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(780,3010)" name="Tunnel">
       <a name="label" val="uclamp_l" />
@@ -3763,23 +3761,23 @@
     </comp>
     <comp lib="0" loc="(990,2860)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ACCS" />
-      <a name="width" val="8" />
+      <a name="label" val="ACCS16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,2990)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="uclamp_m" />
-      <a name="width" val="8" />
+      <a name="label" val="uclamp_m16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,3010)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="ULO" />
-      <a name="width" val="8" />
+      <a name="label" val="ULO16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,3110)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="PROD" />
-      <a name="width" val="8" />
+      <a name="label" val="PROD16" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="0" loc="(990,3140)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3975,7 +3973,7 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="2" loc="(1040,3000)" name="Multiplexer">
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="2" loc="(1040,4720)" name="Multiplexer">
       <a name="width" val="8" />
@@ -4047,10 +4045,10 @@
       <a name="width" val="8" />
     </comp>
     <comp lib="2" loc="(480,2860)" name="Multiplexer">
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="2" loc="(480,3000)" name="Multiplexer">
-      <a name="width" val="8" />
+      <a name="width" val="16" />
     </comp>
     <comp lib="2" loc="(480,4720)" name="Multiplexer">
       <a name="width" val="8" />
@@ -4078,7 +4076,7 @@
     <comp lib="3" loc="(1320,1590)" name="Comparator" />
     <comp lib="3" loc="(1320,2860)" name="Shifter">
       <a name="shift" val="ar" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="3" loc="(1600,1590)" name="Comparator" />
     <comp lib="3" loc="(1600,4720)" name="Comparator">
       <a name="mode" val="unsigned" />
@@ -4092,12 +4090,16 @@
     <comp lib="3" loc="(1600,5050)" name="Comparator">
       <a name="mode" val="unsigned" />
     </comp>
-    <comp lib="3" loc="(200,1030)" name="Comparator"><a name="mode" val="unsigned" /></comp>
+    <comp lib="3" loc="(200,1030)" name="Comparator">
+      <a name="mode" val="unsigned" />
+    </comp>
     <comp lib="3" loc="(200,1700)" name="Comparator" />
     <comp lib="3" loc="(200,1810)" name="Comparator" />
-    <comp lib="3" loc="(200,2860)" name="Multiplier" />
-    <comp lib="3" loc="(200,3000)" name="Comparator" />
-    <comp lib="3" loc="(200,3370)" name="Comparator"><a name="mode" val="unsigned" /></comp>
+    <comp lib="3" loc="(200,2860)" name="Multiplier"><a name="width" val="16" /></comp>
+    <comp lib="3" loc="(200,3000)" name="Comparator"><a name="width" val="16" /></comp>
+    <comp lib="3" loc="(200,3370)" name="Comparator">
+      <a name="mode" val="unsigned" />
+    </comp>
     <comp lib="3" loc="(200,4180)" name="Adder" />
     <comp lib="3" loc="(200,4290)" name="Subtractor" />
     <comp lib="3" loc="(200,4400)" name="Adder" />
@@ -4118,8 +4120,8 @@
     <comp lib="3" loc="(760,1590)" name="Comparator" />
     <comp lib="3" loc="(760,1700)" name="Comparator" />
     <comp lib="3" loc="(760,1810)" name="Comparator" />
-    <comp lib="3" loc="(760,2860)" name="Adder" />
-    <comp lib="3" loc="(760,3000)" name="Comparator" />
+    <comp lib="3" loc="(760,2860)" name="Adder"><a name="width" val="16" /></comp>
+    <comp lib="3" loc="(760,3000)" name="Comparator"><a name="width" val="16" /></comp>
     <comp lib="3" loc="(760,4180)" name="Adder" />
     <comp lib="3" loc="(760,4290)" name="Subtractor" />
     <comp lib="3" loc="(760,4720)" name="Comparator" />
@@ -4128,10 +4130,10 @@
     <comp lib="3" loc="(760,5050)" name="Comparator" />
     <comp lib="5" loc="(1040,2860)" name="Register">
       <a name="appearance" val="classic" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="5" loc="(1040,3110)" name="Register">
       <a name="appearance" val="classic" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="5" loc="(1040,5390)" name="Register">
       <a name="appearance" val="classic" />
     </comp>
@@ -4149,7 +4151,7 @@
     </comp>
     <comp lib="5" loc="(1600,3110)" name="Register">
       <a name="appearance" val="classic" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="5" loc="(200,3110)" name="Register">
       <a name="appearance" val="classic" />
     </comp>
@@ -4171,7 +4173,7 @@
     </comp>
     <comp lib="5" loc="(480,3110)" name="Register">
       <a name="appearance" val="classic" />
-    </comp>
+    <a name="width" val="16" /></comp>
     <comp lib="5" loc="(480,3920)" name="Register">
       <a name="appearance" val="classic" />
       <a name="width" val="1" />
@@ -4965,5 +4967,5 @@
     <wire from="(990,5700)" to="(1000,5700)" />
     <wire from="(990,5810)" to="(1010,5810)" />
     <wire from="(990,5840)" to="(1000,5840)" />
-  </circuit>
+  <comp lib="0" loc="(200,7000)" name="Constant"><a name="width" val="16" /><a name="value" val="0x0" /></comp><comp lib="0" loc="(220,7000)" name="Tunnel"><a name="label" val="ZERO16" /><a name="width" val="16" /></comp><wire from="(200,7000)" to="(220,7000)" /><comp lib="0" loc="(400,7000)" name="Constant"><a name="width" val="16" /><a name="value" val="0x14" /></comp><comp lib="0" loc="(420,7000)" name="Tunnel"><a name="label" val="UHI16" /><a name="width" val="16" /></comp><wire from="(400,7000)" to="(420,7000)" /><comp lib="0" loc="(600,7000)" name="Constant"><a name="width" val="16" /><a name="value" val="0xffec" /></comp><comp lib="0" loc="(620,7000)" name="Tunnel"><a name="label" val="ULO16" /><a name="width" val="16" /></comp><wire from="(600,7000)" to="(620,7000)" /><comp lib="0" loc="(800,7000)" name="Constant"><a name="width" val="4" /><a name="value" val="0x2" /></comp><comp lib="0" loc="(820,7000)" name="Tunnel"><a name="label" val="SH2_4" /><a name="width" val="4" /></comp><wire from="(800,7000)" to="(820,7000)" /><comp lib="0" loc="(200,7080)" name="Bit Extender"><a name="in_width" val="8" /><a name="out_width" val="16" /></comp><comp lib="0" loc="(160,7080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="MULA" /><a name="width" val="8" /></comp><comp lib="0" loc="(200,7080)" name="Tunnel"><a name="label" val="MULA16" /><a name="width" val="16" /></comp><comp lib="0" loc="(400,7080)" name="Bit Extender"><a name="in_width" val="8" /><a name="out_width" val="16" /></comp><comp lib="0" loc="(360,7080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="MULB" /><a name="width" val="8" /></comp><comp lib="0" loc="(400,7080)" name="Tunnel"><a name="label" val="MULB16" /><a name="width" val="16" /></comp><comp lib="0" loc="(600,7080)" name="Bit Extender"><a name="in_width" val="16" /><a name="out_width" val="8" /></comp><comp lib="0" loc="(560,7080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="UCL16" /><a name="width" val="16" /></comp><comp lib="0" loc="(600,7080)" name="Tunnel"><a name="label" val="UCL" /><a name="width" val="8" /></comp><comp lib="7" loc="(240,7170)" name="Text"><a name="text" val="15. Single motor failure overrides (controller unaware)" /><a name="font" val="SansSerif bold 16" /></comp><comp lib="0" loc="(200,7200)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="motor_fail1" /></comp><comp lib="0" loc="(220,7200)" name="Tunnel"><a name="label" val="MF1" /></comp><wire from="(200,7200)" to="(220,7200)" /><comp lib="2" loc="(500,7200)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(450,7190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M1_ok" /><a name="width" val="8" /></comp><wire from="(450,7190)" to="(470,7190)" /><comp lib="0" loc="(450,7210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(450,7210)" to="(470,7210)" /><comp lib="0" loc="(480,7240)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF1" /></comp><wire from="(480,7220)" to="(480,7240)" /><comp lib="0" loc="(520,7200)" name="Tunnel"><a name="label" val="MOT1" /><a name="width" val="8" /></comp><wire from="(500,7200)" to="(520,7200)" /><comp lib="0" loc="(200,7280)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="motor_fail2" /></comp><comp lib="0" loc="(220,7280)" name="Tunnel"><a name="label" val="MF2" /></comp><wire from="(200,7280)" to="(220,7280)" /><comp lib="2" loc="(500,7280)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(450,7270)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M2_ok" /><a name="width" val="8" /></comp><wire from="(450,7270)" to="(470,7270)" /><comp lib="0" loc="(450,7290)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(450,7290)" to="(470,7290)" /><comp lib="0" loc="(480,7320)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF2" /></comp><wire from="(480,7300)" to="(480,7320)" /><comp lib="0" loc="(520,7280)" name="Tunnel"><a name="label" val="MOT2" /><a name="width" val="8" /></comp><wire from="(500,7280)" to="(520,7280)" /><comp lib="0" loc="(200,7360)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="motor_fail3" /></comp><comp lib="0" loc="(220,7360)" name="Tunnel"><a name="label" val="MF3" /></comp><wire from="(200,7360)" to="(220,7360)" /><comp lib="2" loc="(500,7360)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(450,7350)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M3_ok" /><a name="width" val="8" /></comp><wire from="(450,7350)" to="(470,7350)" /><comp lib="0" loc="(450,7370)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(450,7370)" to="(470,7370)" /><comp lib="0" loc="(480,7400)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF3" /></comp><wire from="(480,7380)" to="(480,7400)" /><comp lib="0" loc="(520,7360)" name="Tunnel"><a name="label" val="MOT3" /><a name="width" val="8" /></comp><wire from="(500,7360)" to="(520,7360)" /><comp lib="0" loc="(200,7440)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="motor_fail4" /></comp><comp lib="0" loc="(220,7440)" name="Tunnel"><a name="label" val="MF4" /></comp><wire from="(200,7440)" to="(220,7440)" /><comp lib="2" loc="(500,7440)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(450,7430)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M4_ok" /><a name="width" val="8" /></comp><wire from="(450,7430)" to="(470,7430)" /><comp lib="0" loc="(450,7450)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(450,7450)" to="(470,7450)" /><comp lib="0" loc="(480,7480)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF4" /></comp><wire from="(480,7460)" to="(480,7480)" /><comp lib="0" loc="(520,7440)" name="Tunnel"><a name="label" val="MOT4" /><a name="width" val="8" /></comp><wire from="(500,7440)" to="(520,7440)" /><comp lib="0" loc="(180,1420)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="FD_R" /><a name="width" val="8" /></comp><wire from="(180,1420)" to="(200,1420)" /><comp lib="0" loc="(640,1420)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="FD_P" /><a name="width" val="8" /></comp><wire from="(640,1420)" to="(660,1420)" /><comp lib="0" loc="(1100,1420)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="FD_Y" /><a name="width" val="8" /></comp><wire from="(1100,1420)" to="(1120,1420)" /><comp lib="3" loc="(720,7200)" name="Shifter"><a name="width" val="8" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(660,7190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M1_ok" /><a name="width" val="8" /></comp><wire from="(660,7190)" to="(680,7190)" /><comp lib="0" loc="(660,7210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH2" /><a name="width" val="3" /></comp><wire from="(660,7210)" to="(680,7210)" /><comp lib="0" loc="(740,7200)" name="Tunnel"><a name="label" val="DS1" /><a name="width" val="8" /></comp><wire from="(720,7200)" to="(740,7200)" /><comp lib="2" loc="(900,7200)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(850,7190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(850,7190)" to="(870,7190)" /><comp lib="0" loc="(850,7210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="DS1" /><a name="width" val="8" /></comp><wire from="(850,7210)" to="(870,7210)" /><comp lib="0" loc="(880,7240)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF1" /></comp><wire from="(880,7220)" to="(880,7240)" /><comp lib="0" loc="(920,7200)" name="Tunnel"><a name="label" val="D1" /><a name="width" val="8" /></comp><wire from="(900,7200)" to="(920,7200)" /><comp lib="3" loc="(720,7280)" name="Shifter"><a name="width" val="8" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(660,7270)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M2_ok" /><a name="width" val="8" /></comp><wire from="(660,7270)" to="(680,7270)" /><comp lib="0" loc="(660,7290)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH2" /><a name="width" val="3" /></comp><wire from="(660,7290)" to="(680,7290)" /><comp lib="0" loc="(740,7280)" name="Tunnel"><a name="label" val="DS2" /><a name="width" val="8" /></comp><wire from="(720,7280)" to="(740,7280)" /><comp lib="2" loc="(900,7280)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(850,7270)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(850,7270)" to="(870,7270)" /><comp lib="0" loc="(850,7290)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="DS2" /><a name="width" val="8" /></comp><wire from="(850,7290)" to="(870,7290)" /><comp lib="0" loc="(880,7320)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF2" /></comp><wire from="(880,7300)" to="(880,7320)" /><comp lib="0" loc="(920,7280)" name="Tunnel"><a name="label" val="D2" /><a name="width" val="8" /></comp><wire from="(900,7280)" to="(920,7280)" /><comp lib="3" loc="(720,7360)" name="Shifter"><a name="width" val="8" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(660,7350)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M3_ok" /><a name="width" val="8" /></comp><wire from="(660,7350)" to="(680,7350)" /><comp lib="0" loc="(660,7370)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH2" /><a name="width" val="3" /></comp><wire from="(660,7370)" to="(680,7370)" /><comp lib="0" loc="(740,7360)" name="Tunnel"><a name="label" val="DS3" /><a name="width" val="8" /></comp><wire from="(720,7360)" to="(740,7360)" /><comp lib="2" loc="(900,7360)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(850,7350)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(850,7350)" to="(870,7350)" /><comp lib="0" loc="(850,7370)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="DS3" /><a name="width" val="8" /></comp><wire from="(850,7370)" to="(870,7370)" /><comp lib="0" loc="(880,7400)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF3" /></comp><wire from="(880,7380)" to="(880,7400)" /><comp lib="0" loc="(920,7360)" name="Tunnel"><a name="label" val="D3" /><a name="width" val="8" /></comp><wire from="(900,7360)" to="(920,7360)" /><comp lib="3" loc="(720,7440)" name="Shifter"><a name="width" val="8" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(660,7430)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="M4_ok" /><a name="width" val="8" /></comp><wire from="(660,7430)" to="(680,7430)" /><comp lib="0" loc="(660,7450)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH2" /><a name="width" val="3" /></comp><wire from="(660,7450)" to="(680,7450)" /><comp lib="0" loc="(740,7440)" name="Tunnel"><a name="label" val="DS4" /><a name="width" val="8" /></comp><wire from="(720,7440)" to="(740,7440)" /><comp lib="2" loc="(900,7440)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(850,7430)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO" /><a name="width" val="8" /></comp><wire from="(850,7430)" to="(870,7430)" /><comp lib="0" loc="(850,7450)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="DS4" /><a name="width" val="8" /></comp><wire from="(850,7450)" to="(870,7450)" /><comp lib="0" loc="(880,7480)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="MF4" /></comp><wire from="(880,7460)" to="(880,7480)" /><comp lib="0" loc="(920,7440)" name="Tunnel"><a name="label" val="D4" /><a name="width" val="8" /></comp><wire from="(900,7440)" to="(920,7440)" /><comp lib="3" loc="(260,7560)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(200,7550)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D2" /><a name="width" val="8" /></comp><wire from="(200,7550)" to="(220,7550)" /><comp lib="0" loc="(200,7570)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D4" /><a name="width" val="8" /></comp><wire from="(200,7570)" to="(220,7570)" /><comp lib="0" loc="(280,7560)" name="Tunnel"><a name="label" val="D24" /><a name="width" val="8" /></comp><wire from="(260,7560)" to="(280,7560)" /><comp lib="3" loc="(260,7620)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(200,7610)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D1" /><a name="width" val="8" /></comp><wire from="(200,7610)" to="(220,7610)" /><comp lib="0" loc="(200,7630)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D3" /><a name="width" val="8" /></comp><wire from="(200,7630)" to="(220,7630)" /><comp lib="0" loc="(280,7620)" name="Tunnel"><a name="label" val="D13" /><a name="width" val="8" /></comp><wire from="(260,7620)" to="(280,7620)" /><comp lib="3" loc="(480,7590)" name="Subtractor"><a name="width" val="8" /></comp><comp lib="0" loc="(420,7580)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D24" /><a name="width" val="8" /></comp><wire from="(420,7580)" to="(440,7580)" /><comp lib="0" loc="(420,7600)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D13" /><a name="width" val="8" /></comp><wire from="(420,7600)" to="(440,7600)" /><comp lib="0" loc="(500,7590)" name="Tunnel"><a name="label" val="FD_R" /><a name="width" val="8" /></comp><wire from="(480,7590)" to="(500,7590)" /><comp lib="3" loc="(720,7560)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(660,7550)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D1" /><a name="width" val="8" /></comp><wire from="(660,7550)" to="(680,7550)" /><comp lib="0" loc="(660,7570)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D2" /><a name="width" val="8" /></comp><wire from="(660,7570)" to="(680,7570)" /><comp lib="0" loc="(740,7560)" name="Tunnel"><a name="label" val="D12" /><a name="width" val="8" /></comp><wire from="(720,7560)" to="(740,7560)" /><comp lib="3" loc="(720,7620)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(660,7610)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D3" /><a name="width" val="8" /></comp><wire from="(660,7610)" to="(680,7610)" /><comp lib="0" loc="(660,7630)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D4" /><a name="width" val="8" /></comp><wire from="(660,7630)" to="(680,7630)" /><comp lib="0" loc="(740,7620)" name="Tunnel"><a name="label" val="D34" /><a name="width" val="8" /></comp><wire from="(720,7620)" to="(740,7620)" /><comp lib="3" loc="(940,7590)" name="Subtractor"><a name="width" val="8" /></comp><comp lib="0" loc="(880,7580)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D12" /><a name="width" val="8" /></comp><wire from="(880,7580)" to="(900,7580)" /><comp lib="0" loc="(880,7600)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D34" /><a name="width" val="8" /></comp><wire from="(880,7600)" to="(900,7600)" /><comp lib="0" loc="(960,7590)" name="Tunnel"><a name="label" val="FD_P" /><a name="width" val="8" /></comp><wire from="(940,7590)" to="(960,7590)" /><comp lib="3" loc="(1180,7560)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(1120,7550)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D2" /><a name="width" val="8" /></comp><wire from="(1120,7550)" to="(1140,7550)" /><comp lib="0" loc="(1120,7570)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D3" /><a name="width" val="8" /></comp><wire from="(1120,7570)" to="(1140,7570)" /><comp lib="0" loc="(1200,7560)" name="Tunnel"><a name="label" val="D23" /><a name="width" val="8" /></comp><wire from="(1180,7560)" to="(1200,7560)" /><comp lib="3" loc="(1180,7620)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(1120,7610)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D1" /><a name="width" val="8" /></comp><wire from="(1120,7610)" to="(1140,7610)" /><comp lib="0" loc="(1120,7630)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D4" /><a name="width" val="8" /></comp><wire from="(1120,7630)" to="(1140,7630)" /><comp lib="0" loc="(1200,7620)" name="Tunnel"><a name="label" val="D14" /><a name="width" val="8" /></comp><wire from="(1180,7620)" to="(1200,7620)" /><comp lib="3" loc="(1400,7590)" name="Subtractor"><a name="width" val="8" /></comp><comp lib="0" loc="(1340,7580)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D23" /><a name="width" val="8" /></comp><wire from="(1340,7580)" to="(1360,7580)" /><comp lib="0" loc="(1340,7600)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="D14" /><a name="width" val="8" /></comp><wire from="(1340,7600)" to="(1360,7600)" /><comp lib="0" loc="(1420,7590)" name="Tunnel"><a name="label" val="FD_Y" /><a name="width" val="8" /></comp><wire from="(1400,7590)" to="(1420,7590)" /><comp lib="7" loc="(290,7760)" name="Text"><a name="text" val="16. Battery 16-bit (1800): ~5 min at T=40, ~19 s fast_drain, warn 20%, land 10%" /><a name="font" val="SansSerif bold 16" /></comp><comp lib="0" loc="(200,7820)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="bat_reset" /></comp><comp lib="0" loc="(220,7820)" name="Tunnel"><a name="label" val="BATRST" /></comp><wire from="(200,7820)" to="(220,7820)" /><comp lib="0" loc="(420,7820)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="fast_drain" /></comp><comp lib="0" loc="(440,7820)" name="Tunnel"><a name="label" val="FASTDR" /></comp><wire from="(420,7820)" to="(440,7820)" /><comp lib="0" loc="(200,7880)" name="Constant"><a name="width" val="16" /><a name="value" val="0x708" /></comp><comp lib="0" loc="(220,7880)" name="Tunnel"><a name="label" val="BAT_FULL" /><a name="width" val="16" /></comp><wire from="(200,7880)" to="(220,7880)" /><comp lib="0" loc="(400,7880)" name="Constant"><a name="width" val="16" /><a name="value" val="0x168" /></comp><comp lib="0" loc="(420,7880)" name="Tunnel"><a name="label" val="BAT_WTH" /><a name="width" val="16" /></comp><wire from="(400,7880)" to="(420,7880)" /><comp lib="0" loc="(600,7880)" name="Constant"><a name="width" val="16" /><a name="value" val="0xb4" /></comp><comp lib="0" loc="(620,7880)" name="Tunnel"><a name="label" val="BAT_LTH" /><a name="width" val="16" /></comp><wire from="(600,7880)" to="(620,7880)" /><comp lib="0" loc="(800,7880)" name="Constant"><a name="width" val="16" /><a name="value" val="0x1" /></comp><comp lib="0" loc="(820,7880)" name="Tunnel"><a name="label" val="ONE16" /><a name="width" val="16" /></comp><wire from="(800,7880)" to="(820,7880)" /><comp lib="0" loc="(1000,7880)" name="Constant"><a name="width" val="3" /><a name="value" val="0x4" /></comp><comp lib="0" loc="(1020,7880)" name="Tunnel"><a name="label" val="SH4_8" /><a name="width" val="3" /></comp><wire from="(1000,7880)" to="(1020,7880)" /><comp lib="0" loc="(1200,7880)" name="Constant"><a name="width" val="4" /><a name="value" val="0x4" /></comp><comp lib="0" loc="(1220,7880)" name="Tunnel"><a name="label" val="SH4_16" /><a name="width" val="4" /></comp><wire from="(1200,7880)" to="(1220,7880)" /><comp lib="0" loc="(1400,7880)" name="Constant"><a name="width" val="4" /><a name="value" val="0x2" /></comp><comp lib="0" loc="(1420,7880)" name="Tunnel"><a name="label" val="SH2_B16" /><a name="width" val="4" /></comp><wire from="(1400,7880)" to="(1420,7880)" /><comp lib="3" loc="(260,7960)" name="Shifter"><a name="width" val="8" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(200,7950)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_raw" /><a name="width" val="8" /></comp><wire from="(200,7950)" to="(220,7950)" /><comp lib="0" loc="(200,7970)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH4_8" /><a name="width" val="3" /></comp><wire from="(200,7970)" to="(220,7970)" /><comp lib="0" loc="(280,7960)" name="Tunnel"><a name="label" val="B_sh8" /><a name="width" val="8" /></comp><wire from="(260,7960)" to="(280,7960)" /><comp lib="0" loc="(400,7960)" name="Bit Extender"><a name="in_width" val="8" /><a name="out_width" val="16" /><a name="type" val="zero" /></comp><comp lib="0" loc="(360,7960)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_sh8" /><a name="width" val="8" /></comp><comp lib="0" loc="(400,7960)" name="Tunnel"><a name="label" val="B_sh16" /><a name="width" val="16" /></comp><comp lib="3" loc="(520,7960)" name="Adder"><a name="width" val="16" /></comp><comp lib="0" loc="(460,7950)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_sh16" /><a name="width" val="16" /></comp><wire from="(460,7950)" to="(480,7950)" /><comp lib="0" loc="(460,7970)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ONE16" /><a name="width" val="16" /></comp><wire from="(460,7970)" to="(480,7970)" /><comp lib="0" loc="(540,7960)" name="Tunnel"><a name="label" val="B_base" /><a name="width" val="16" /></comp><wire from="(520,7960)" to="(540,7960)" /><comp lib="3" loc="(720,7960)" name="Shifter"><a name="width" val="16" /><a name="shift" val="ll" /></comp><comp lib="0" loc="(660,7950)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_base" /><a name="width" val="16" /></comp><wire from="(660,7950)" to="(680,7950)" /><comp lib="0" loc="(660,7970)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH4_16" /><a name="width" val="4" /></comp><wire from="(660,7970)" to="(680,7970)" /><comp lib="0" loc="(740,7960)" name="Tunnel"><a name="label" val="B_fast" /><a name="width" val="16" /></comp><wire from="(720,7960)" to="(740,7960)" /><comp lib="2" loc="(920,7960)" name="Multiplexer"><a name="width" val="16" /></comp><comp lib="0" loc="(870,7950)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_base" /><a name="width" val="16" /></comp><wire from="(870,7950)" to="(890,7950)" /><comp lib="0" loc="(870,7970)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_fast" /><a name="width" val="16" /></comp><wire from="(870,7970)" to="(890,7970)" /><comp lib="0" loc="(900,8000)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="FASTDR" /></comp><wire from="(900,7980)" to="(900,8000)" /><comp lib="0" loc="(940,7960)" name="Tunnel"><a name="label" val="B_drain" /><a name="width" val="16" /></comp><wire from="(920,7960)" to="(940,7960)" /><comp lib="3" loc="(260,8070)" name="Comparator"><a name="width" val="16" /><a name="mode" val="unsigned" /></comp><comp lib="0" loc="(200,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(200,8060)" to="(220,8060)" /><comp lib="0" loc="(200,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_drain" /><a name="width" val="16" /></comp><wire from="(200,8080)" to="(220,8080)" /><comp lib="0" loc="(280,8060)" name="Tunnel"><a name="label" val="B_gt" /></comp><wire from="(260,8060)" to="(280,8060)" /><comp lib="3" loc="(460,8070)" name="Subtractor"><a name="width" val="16" /></comp><comp lib="0" loc="(400,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(400,8060)" to="(420,8060)" /><comp lib="0" loc="(400,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_drain" /><a name="width" val="16" /></comp><wire from="(400,8080)" to="(420,8080)" /><comp lib="0" loc="(480,8070)" name="Tunnel"><a name="label" val="B_sub" /><a name="width" val="16" /></comp><wire from="(460,8070)" to="(480,8070)" /><comp lib="2" loc="(660,8070)" name="Multiplexer"><a name="width" val="16" /></comp><comp lib="0" loc="(610,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO16" /><a name="width" val="16" /></comp><wire from="(610,8060)" to="(630,8060)" /><comp lib="0" loc="(610,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_sub" /><a name="width" val="16" /></comp><wire from="(610,8080)" to="(630,8080)" /><comp lib="0" loc="(640,8110)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="B_gt" /></comp><wire from="(640,8090)" to="(640,8110)" /><comp lib="0" loc="(680,8070)" name="Tunnel"><a name="label" val="B_after" /><a name="width" val="16" /></comp><wire from="(660,8070)" to="(680,8070)" /><comp lib="1" loc="(860,8070)" name="OR Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(810,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="RST" /></comp><wire from="(810,8060)" to="(830,8060)" /><comp lib="0" loc="(810,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BATRST" /></comp><wire from="(810,8080)" to="(830,8080)" /><comp lib="0" loc="(880,8070)" name="Tunnel"><a name="label" val="B_reload" /></comp><wire from="(860,8070)" to="(880,8070)" /><comp lib="1" loc="(1040,8070)" name="AND Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(990,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="LOOPEN" /></comp><wire from="(990,8060)" to="(1010,8060)" /><comp lib="0" loc="(990,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="FLY" /></comp><wire from="(990,8080)" to="(1010,8080)" /><comp lib="0" loc="(1060,8070)" name="Tunnel"><a name="label" val="B_drain_en" /></comp><wire from="(1040,8070)" to="(1060,8070)" /><comp lib="1" loc="(1220,8070)" name="OR Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(1170,8060)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_reload" /></comp><wire from="(1170,8060)" to="(1190,8060)" /><comp lib="0" loc="(1170,8080)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_drain_en" /></comp><wire from="(1170,8080)" to="(1190,8080)" /><comp lib="0" loc="(1240,8070)" name="Tunnel"><a name="label" val="B_en" /></comp><wire from="(1220,8070)" to="(1240,8070)" /><comp lib="2" loc="(260,8190)" name="Multiplexer"><a name="width" val="16" /></comp><comp lib="0" loc="(210,8180)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_after" /><a name="width" val="16" /></comp><wire from="(210,8180)" to="(230,8180)" /><comp lib="0" loc="(210,8200)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT_FULL" /><a name="width" val="16" /></comp><wire from="(210,8200)" to="(230,8200)" /><comp lib="0" loc="(240,8230)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="B_reload" /></comp><wire from="(240,8210)" to="(240,8230)" /><comp lib="0" loc="(280,8190)" name="Tunnel"><a name="label" val="B_in" /><a name="width" val="16" /></comp><wire from="(260,8190)" to="(280,8190)" /><comp lib="5" loc="(480,8190)" name="Register"><a name="width" val="16" /><a name="appearance" val="classic" /></comp><comp lib="0" loc="(430,8190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_in" /><a name="width" val="16" /></comp><wire from="(430,8190)" to="(450,8190)" /><comp lib="0" loc="(430,8200)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_en" /></comp><wire from="(430,8200)" to="(450,8200)" /><comp lib="0" loc="(440,8250)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="CLK" /></comp><wire from="(440,8250)" to="(460,8250)" /><wire from="(460,8210)" to="(460,8250)" /><comp lib="0" loc="(500,8190)" name="Tunnel"><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(480,8190)" to="(500,8190)" /><comp lib="3" loc="(700,8190)" name="Comparator"><a name="width" val="16" /><a name="mode" val="unsigned" /></comp><comp lib="0" loc="(640,8180)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(640,8180)" to="(660,8180)" /><comp lib="0" loc="(640,8200)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT_WTH" /><a name="width" val="16" /></comp><wire from="(640,8200)" to="(660,8200)" /><comp lib="0" loc="(720,8180)" name="Tunnel"><a name="label" val="B_gw" /></comp><wire from="(700,8180)" to="(720,8180)" /><comp lib="1" loc="(860,8180)" name="NOT Gate"><a name="size" val="30" /></comp><comp lib="0" loc="(810,8180)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_gw" /></comp><wire from="(810,8180)" to="(830,8180)" /><comp lib="0" loc="(880,8180)" name="Tunnel"><a name="label" val="BAT_WARN" /></comp><wire from="(860,8180)" to="(880,8180)" /><comp lib="3" loc="(260,8310)" name="Comparator"><a name="width" val="16" /><a name="mode" val="unsigned" /></comp><comp lib="0" loc="(200,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(200,8300)" to="(220,8300)" /><comp lib="0" loc="(200,8320)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT_LTH" /><a name="width" val="16" /></comp><wire from="(200,8320)" to="(220,8320)" /><comp lib="0" loc="(280,8300)" name="Tunnel"><a name="label" val="B_gl" /></comp><wire from="(260,8300)" to="(280,8300)" /><comp lib="1" loc="(420,8300)" name="NOT Gate"><a name="size" val="30" /></comp><comp lib="0" loc="(370,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="B_gl" /></comp><wire from="(370,8300)" to="(390,8300)" /><comp lib="0" loc="(440,8300)" name="Tunnel"><a name="label" val="BAT_LAND" /></comp><wire from="(420,8300)" to="(440,8300)" /><comp lib="3" loc="(620,8310)" name="Comparator"><a name="width" val="16" /><a name="mode" val="unsigned" /></comp><comp lib="0" loc="(560,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(560,8300)" to="(580,8300)" /><comp lib="0" loc="(560,8320)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ZERO16" /><a name="width" val="16" /></comp><wire from="(560,8320)" to="(580,8320)" /><comp lib="0" loc="(640,8310)" name="Tunnel"><a name="label" val="BAT_EMPTY" /></comp><wire from="(620,8310)" to="(640,8310)" /><comp lib="3" loc="(820,8310)" name="Shifter"><a name="width" val="16" /><a name="shift" val="lr" /></comp><comp lib="0" loc="(760,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT" /><a name="width" val="16" /></comp><wire from="(760,8300)" to="(780,8300)" /><comp lib="0" loc="(760,8320)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="SH2_B16" /><a name="width" val="4" /></comp><wire from="(760,8320)" to="(780,8320)" /><comp lib="0" loc="(840,8310)" name="Tunnel"><a name="label" val="T_cap16" /><a name="width" val="16" /></comp><wire from="(820,8310)" to="(840,8310)" /><comp lib="0" loc="(960,8310)" name="Bit Extender"><a name="in_width" val="16" /><a name="out_width" val="8" /><a name="type" val="zero" /></comp><comp lib="0" loc="(920,8310)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_cap16" /><a name="width" val="16" /></comp><comp lib="0" loc="(960,8310)" name="Tunnel"><a name="label" val="T_cap" /><a name="width" val="8" /></comp><comp lib="3" loc="(1120,8310)" name="Comparator"><a name="width" val="8" /><a name="mode" val="unsigned" /></comp><comp lib="0" loc="(1060,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_raw" /><a name="width" val="8" /></comp><wire from="(1060,8300)" to="(1080,8300)" /><comp lib="0" loc="(1060,8320)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_cap" /><a name="width" val="8" /></comp><wire from="(1060,8320)" to="(1080,8320)" /><comp lib="0" loc="(1140,8300)" name="Tunnel"><a name="label" val="T_gtcap" /></comp><wire from="(1120,8300)" to="(1140,8300)" /><comp lib="2" loc="(1320,8310)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(1270,8300)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_raw" /><a name="width" val="8" /></comp><wire from="(1270,8300)" to="(1290,8300)" /><comp lib="0" loc="(1270,8320)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_cap" /><a name="width" val="8" /></comp><wire from="(1270,8320)" to="(1290,8320)" /><comp lib="0" loc="(1300,8350)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="T_gtcap" /></comp><wire from="(1300,8330)" to="(1300,8350)" /><comp lib="0" loc="(1340,8310)" name="Tunnel"><a name="label" val="T_min" /><a name="width" val="8" /></comp><wire from="(1320,8310)" to="(1340,8310)" /><comp lib="2" loc="(260,8420)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(210,8410)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_raw" /><a name="width" val="8" /></comp><wire from="(210,8410)" to="(230,8410)" /><comp lib="0" loc="(210,8430)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="T_min" /><a name="width" val="8" /></comp><wire from="(210,8430)" to="(230,8430)" /><comp lib="0" loc="(240,8460)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="BAT_LAND" /></comp><wire from="(240,8440)" to="(240,8460)" /><comp lib="0" loc="(280,8420)" name="Tunnel"><a name="label" val="T" /><a name="width" val="8" /></comp><wire from="(260,8420)" to="(280,8420)" /><comp lib="1" loc="(460,8420)" name="NOT Gate"><a name="size" val="30" /></comp><comp lib="0" loc="(410,8420)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT_EMPTY" /></comp><wire from="(410,8420)" to="(430,8420)" /><comp lib="0" loc="(480,8420)" name="Tunnel"><a name="label" val="BAT_OK" /></comp><wire from="(460,8420)" to="(480,8420)" /><comp lib="1" loc="(660,8420)" name="AND Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(610,8410)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ARM_raw" /></comp><wire from="(610,8410)" to="(630,8410)" /><comp lib="0" loc="(610,8430)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAT_OK" /></comp><wire from="(610,8430)" to="(630,8430)" /><comp lib="0" loc="(680,8420)" name="Tunnel"><a name="label" val="ARM" /></comp><wire from="(660,8420)" to="(680,8420)" /><comp lib="7" loc="(260,8540)" name="Text"><a name="text" val="17. Steering targets (roll/pitch clamped +/-30; yaw wraps at +/-128)" /><a name="font" val="SansSerif bold 16" /></comp><comp lib="0" loc="(200,8600)" name="Constant"><a name="width" val="8" /><a name="value" val="0x1e" /></comp><comp lib="0" loc="(220,8600)" name="Tunnel"><a name="label" val="TGT_HI" /><a name="width" val="8" /></comp><wire from="(200,8600)" to="(220,8600)" /><comp lib="0" loc="(400,8600)" name="Constant"><a name="width" val="8" /><a name="value" val="0xe2" /></comp><comp lib="0" loc="(420,8600)" name="Tunnel"><a name="label" val="TGT_LO" /><a name="width" val="8" /></comp><wire from="(400,8600)" to="(420,8600)" /><comp lib="0" loc="(200,8660)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="target_roll" /><a name="width" val="8" /></comp><comp lib="0" loc="(220,8660)" name="Tunnel"><a name="label" val="TRG_R_in" /><a name="width" val="8" /></comp><wire from="(200,8660)" to="(220,8660)" /><comp lib="0" loc="(440,8660)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="target_pitch" /><a name="width" val="8" /></comp><comp lib="0" loc="(460,8660)" name="Tunnel"><a name="label" val="TRG_P_in" /><a name="width" val="8" /></comp><wire from="(440,8660)" to="(460,8660)" /><comp lib="0" loc="(680,8660)" name="Pin"><a name="appearance" val="classic" /><a name="label" val="target_yaw" /><a name="width" val="8" /></comp><comp lib="0" loc="(700,8660)" name="Tunnel"><a name="label" val="TGT_Y" /><a name="width" val="8" /></comp><wire from="(680,8660)" to="(700,8660)" /><comp lib="3" loc="(260,8750)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(200,8740)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TRG_R_in" /><a name="width" val="8" /></comp><wire from="(200,8740)" to="(220,8740)" /><comp lib="0" loc="(200,8760)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_HI" /><a name="width" val="8" /></comp><wire from="(200,8760)" to="(220,8760)" /><comp lib="0" loc="(280,8740)" name="Tunnel"><a name="label" val="tcr_g" /></comp><wire from="(260,8740)" to="(280,8740)" /><comp lib="2" loc="(460,8750)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(410,8740)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TRG_R_in" /><a name="width" val="8" /></comp><wire from="(410,8740)" to="(430,8740)" /><comp lib="0" loc="(410,8760)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_HI" /><a name="width" val="8" /></comp><wire from="(410,8760)" to="(430,8760)" /><comp lib="0" loc="(440,8790)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="tcr_g" /></comp><wire from="(440,8770)" to="(440,8790)" /><comp lib="0" loc="(480,8750)" name="Tunnel"><a name="label" val="tcr_m" /><a name="width" val="8" /></comp><wire from="(460,8750)" to="(480,8750)" /><comp lib="3" loc="(680,8750)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(620,8740)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="tcr_m" /><a name="width" val="8" /></comp><wire from="(620,8740)" to="(640,8740)" /><comp lib="0" loc="(620,8760)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_LO" /><a name="width" val="8" /></comp><wire from="(620,8760)" to="(640,8760)" /><comp lib="0" loc="(700,8760)" name="Tunnel"><a name="label" val="tcr_l" /></comp><wire from="(680,8760)" to="(700,8760)" /><comp lib="2" loc="(880,8750)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(830,8740)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="tcr_m" /><a name="width" val="8" /></comp><wire from="(830,8740)" to="(850,8740)" /><comp lib="0" loc="(830,8760)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_LO" /><a name="width" val="8" /></comp><wire from="(830,8760)" to="(850,8760)" /><comp lib="0" loc="(860,8790)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="tcr_l" /></comp><wire from="(860,8770)" to="(860,8790)" /><comp lib="0" loc="(900,8750)" name="Tunnel"><a name="label" val="TGT_R" /><a name="width" val="8" /></comp><wire from="(880,8750)" to="(900,8750)" /><comp lib="3" loc="(260,8850)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(200,8840)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TRG_P_in" /><a name="width" val="8" /></comp><wire from="(200,8840)" to="(220,8840)" /><comp lib="0" loc="(200,8860)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_HI" /><a name="width" val="8" /></comp><wire from="(200,8860)" to="(220,8860)" /><comp lib="0" loc="(280,8840)" name="Tunnel"><a name="label" val="tcp_g" /></comp><wire from="(260,8840)" to="(280,8840)" /><comp lib="2" loc="(460,8850)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(410,8840)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TRG_P_in" /><a name="width" val="8" /></comp><wire from="(410,8840)" to="(430,8840)" /><comp lib="0" loc="(410,8860)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_HI" /><a name="width" val="8" /></comp><wire from="(410,8860)" to="(430,8860)" /><comp lib="0" loc="(440,8890)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="tcp_g" /></comp><wire from="(440,8870)" to="(440,8890)" /><comp lib="0" loc="(480,8850)" name="Tunnel"><a name="label" val="tcp_m" /><a name="width" val="8" /></comp><wire from="(460,8850)" to="(480,8850)" /><comp lib="3" loc="(680,8850)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(620,8840)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="tcp_m" /><a name="width" val="8" /></comp><wire from="(620,8840)" to="(640,8840)" /><comp lib="0" loc="(620,8860)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_LO" /><a name="width" val="8" /></comp><wire from="(620,8860)" to="(640,8860)" /><comp lib="0" loc="(700,8860)" name="Tunnel"><a name="label" val="tcp_l" /></comp><wire from="(680,8860)" to="(700,8860)" /><comp lib="2" loc="(880,8850)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(830,8840)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="tcp_m" /><a name="width" val="8" /></comp><wire from="(830,8840)" to="(850,8840)" /><comp lib="0" loc="(830,8860)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_LO" /><a name="width" val="8" /></comp><wire from="(830,8860)" to="(850,8860)" /><comp lib="0" loc="(860,8890)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="tcp_l" /></comp><wire from="(860,8870)" to="(860,8890)" /><comp lib="0" loc="(900,8850)" name="Tunnel"><a name="label" val="TGT_P" /><a name="width" val="8" /></comp><wire from="(880,8850)" to="(900,8850)" /><comp lib="0" loc="(180,1440)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_R" /><a name="width" val="8" /></comp><wire from="(180,1440)" to="(200,1440)" /><comp lib="0" loc="(640,1440)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_P" /><a name="width" val="8" /></comp><wire from="(640,1440)" to="(660,1440)" /><comp lib="0" loc="(1100,1440)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y_eff" /><a name="width" val="8" /></comp><wire from="(1100,1440)" to="(1120,1440)" /><comp lib="7" loc="(290,8940)" name="Text"><a name="text" val="17b. Yaw target ramp (+/-8/loop) &amp; wrapped yaw error failsafe (|EST_Y - TGT_Y_eff| &gt; 60)" /><a name="font" val="SansSerif bold 16" /></comp><comp lib="0" loc="(200,9000)" name="Constant"><a name="width" val="8" /><a name="value" val="0x8" /></comp><comp lib="0" loc="(220,9000)" name="Tunnel"><a name="label" val="YR_HI" /><a name="width" val="8" /></comp><wire from="(200,9000)" to="(220,9000)" /><comp lib="0" loc="(400,9000)" name="Constant"><a name="width" val="8" /><a name="value" val="0xf8" /></comp><comp lib="0" loc="(420,9000)" name="Tunnel"><a name="label" val="YR_LO" /><a name="width" val="8" /></comp><wire from="(400,9000)" to="(420,9000)" /><comp lib="0" loc="(600,9000)" name="Constant"><a name="width" val="8" /><a name="value" val="0xc4" /></comp><comp lib="0" loc="(620,9000)" name="Tunnel"><a name="label" val="YERR_LO" /><a name="width" val="8" /></comp><wire from="(600,9000)" to="(620,9000)" /><comp lib="3" loc="(260,9080)" name="Subtractor"><a name="width" val="8" /></comp><comp lib="0" loc="(200,9070)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y" /><a name="width" val="8" /></comp><wire from="(200,9070)" to="(220,9070)" /><comp lib="0" loc="(200,9090)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y_r" /><a name="width" val="8" /></comp><wire from="(200,9090)" to="(220,9090)" /><comp lib="0" loc="(280,9080)" name="Tunnel"><a name="label" val="Y_diff" /><a name="width" val="8" /></comp><wire from="(260,9080)" to="(280,9080)" /><comp lib="3" loc="(460,9080)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(400,9070)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="Y_diff" /><a name="width" val="8" /></comp><wire from="(400,9070)" to="(420,9070)" /><comp lib="0" loc="(400,9090)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="YR_HI" /><a name="width" val="8" /></comp><wire from="(400,9090)" to="(420,9090)" /><comp lib="0" loc="(480,9070)" name="Tunnel"><a name="label" val="yr_g" /></comp><wire from="(460,9070)" to="(480,9070)" /><comp lib="2" loc="(660,9080)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(610,9070)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="Y_diff" /><a name="width" val="8" /></comp><wire from="(610,9070)" to="(630,9070)" /><comp lib="0" loc="(610,9090)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="YR_HI" /><a name="width" val="8" /></comp><wire from="(610,9090)" to="(630,9090)" /><comp lib="0" loc="(640,9120)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="yr_g" /></comp><wire from="(640,9100)" to="(640,9120)" /><comp lib="0" loc="(680,9080)" name="Tunnel"><a name="label" val="yr_m" /><a name="width" val="8" /></comp><wire from="(660,9080)" to="(680,9080)" /><comp lib="3" loc="(880,9080)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(820,9070)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="yr_m" /><a name="width" val="8" /></comp><wire from="(820,9070)" to="(840,9070)" /><comp lib="0" loc="(820,9090)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="YR_LO" /><a name="width" val="8" /></comp><wire from="(820,9090)" to="(840,9090)" /><comp lib="0" loc="(900,9090)" name="Tunnel"><a name="label" val="yr_l" /></comp><wire from="(880,9090)" to="(900,9090)" /><comp lib="2" loc="(1080,9080)" name="Multiplexer"><a name="width" val="8" /></comp><comp lib="0" loc="(1030,9070)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="yr_m" /><a name="width" val="8" /></comp><wire from="(1030,9070)" to="(1050,9070)" /><comp lib="0" loc="(1030,9090)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="YR_LO" /><a name="width" val="8" /></comp><wire from="(1030,9090)" to="(1050,9090)" /><comp lib="0" loc="(1060,9120)" name="Tunnel"><a name="facing" val="north" /><a name="label" val="yr_l" /></comp><wire from="(1060,9100)" to="(1060,9120)" /><comp lib="0" loc="(1100,9080)" name="Tunnel"><a name="label" val="Y_step" /><a name="width" val="8" /></comp><wire from="(1080,9080)" to="(1100,9080)" /><comp lib="3" loc="(260,9200)" name="Adder"><a name="width" val="8" /></comp><comp lib="0" loc="(200,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y_r" /><a name="width" val="8" /></comp><wire from="(200,9190)" to="(220,9190)" /><comp lib="0" loc="(200,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="Y_step" /><a name="width" val="8" /></comp><wire from="(200,9210)" to="(220,9210)" /><comp lib="0" loc="(280,9200)" name="Tunnel"><a name="label" val="TGT_Y_eff" /><a name="width" val="8" /></comp><wire from="(260,9200)" to="(280,9200)" /><comp lib="5" loc="(480,9200)" name="Register"><a name="width" val="8" /><a name="appearance" val="classic" /></comp><comp lib="0" loc="(430,9200)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y_eff" /><a name="width" val="8" /></comp><wire from="(430,9200)" to="(450,9200)" /><comp lib="0" loc="(430,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="LOOPEN" /></comp><wire from="(430,9210)" to="(450,9210)" /><comp lib="0" loc="(440,9260)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="CLK" /></comp><wire from="(440,9260)" to="(460,9260)" /><wire from="(460,9220)" to="(460,9260)" /><comp lib="0" loc="(470,9260)" name="Tunnel"><a name="label" val="RST" /></comp><wire from="(470,9220)" to="(470,9260)" /><comp lib="0" loc="(500,9200)" name="Tunnel"><a name="label" val="TGT_Y_r" /><a name="width" val="8" /></comp><wire from="(480,9200)" to="(500,9200)" /><comp lib="3" loc="(700,9200)" name="Subtractor"><a name="width" val="8" /></comp><comp lib="0" loc="(640,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="EST_Y" /><a name="width" val="8" /></comp><wire from="(640,9190)" to="(660,9190)" /><comp lib="0" loc="(640,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TGT_Y_eff" /><a name="width" val="8" /></comp><wire from="(640,9210)" to="(660,9210)" /><comp lib="0" loc="(720,9200)" name="Tunnel"><a name="label" val="Y_ERR" /><a name="width" val="8" /></comp><wire from="(700,9200)" to="(720,9200)" /><comp lib="3" loc="(900,9200)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(840,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="Y_ERR" /><a name="width" val="8" /></comp><wire from="(840,9190)" to="(860,9190)" /><comp lib="0" loc="(840,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="TH" /><a name="width" val="8" /></comp><wire from="(840,9210)" to="(860,9210)" /><comp lib="0" loc="(920,9190)" name="Tunnel"><a name="label" val="ye_hi" /></comp><wire from="(900,9190)" to="(920,9190)" /><comp lib="3" loc="(1100,9200)" name="Comparator"><a name="width" val="8" /><a name="mode" val="twosComplement" /></comp><comp lib="0" loc="(1040,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="Y_ERR" /><a name="width" val="8" /></comp><wire from="(1040,9190)" to="(1060,9190)" /><comp lib="0" loc="(1040,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="YERR_LO" /><a name="width" val="8" /></comp><wire from="(1040,9210)" to="(1060,9210)" /><comp lib="0" loc="(1120,9210)" name="Tunnel"><a name="label" val="ye_lo" /></comp><wire from="(1100,9210)" to="(1120,9210)" /><comp lib="1" loc="(1280,9200)" name="OR Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(1230,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ye_hi" /></comp><wire from="(1230,9190)" to="(1250,9190)" /><comp lib="0" loc="(1230,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ye_lo" /></comp><wire from="(1230,9210)" to="(1250,9210)" /><comp lib="0" loc="(1300,9200)" name="Tunnel"><a name="label" val="ye_ang" /></comp><wire from="(1280,9200)" to="(1300,9200)" /><comp lib="0" loc="(1300,1400)" name="Tunnel"><a name="label" val="BAD_Y_diff" /></comp><wire from="(1280,1400)" to="(1300,1400)" /><comp lib="1" loc="(1460,9200)" name="OR Gate"><a name="size" val="30" /><a name="inputs" val="2" /></comp><comp lib="0" loc="(1410,9190)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="ye_ang" /></comp><wire from="(1410,9190)" to="(1430,9190)" /><comp lib="0" loc="(1410,9210)" name="Tunnel"><a name="facing" val="east" /><a name="label" val="BAD_Y_diff" /></comp><wire from="(1410,9210)" to="(1430,9210)" /><comp lib="0" loc="(1480,9200)" name="Tunnel"><a name="label" val="BAD_Y_safe" /></comp><wire from="(1460,9200)" to="(1480,9200)" /></circuit>
 </project>
