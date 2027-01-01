@@ -1,3 +1,5 @@
 backup/
 logisim-evolution-*.jar
 build_classes/
+backup_before_slim_ui/
+quadcopter_dashboard.circ.bak
